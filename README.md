@@ -12,3 +12,7 @@ Built website only, published for device and network testing (iPad, Android, Ira
 ## Test room (v16)
 
 `room-test/` holds a test build of the 3D office (commit in `room-test/version.txt`), for checking on real devices and from Iran. Not the live website.
+
+## Home page test
+
+`home-test/` holds the home-page package prepared for mindhunter.me (the approved v16 room plus the simple version; commit in `home-test/version.txt`; noindex added for this preview only). For review, not the live website.
